@@ -2,6 +2,7 @@ Airliners
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Chatujme.cz
 Codolio
 DeviantArt
@@ -12,7 +13,6 @@ HackerNews
 Hashnode
 Hubski
 Instapaper
-Itch.io
 Linktree
 ObservableHQ
 Odysee
@@ -27,13 +27,14 @@ Shelf
 SlideShare
 Splice
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
-eintracht
 fixya
 igromania
 interpals
