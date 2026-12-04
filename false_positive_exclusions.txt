@@ -10,11 +10,12 @@ DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-HackerNews
 Hashnode
 Hubski
 Instapaper
 Linktree
+LushStories
+Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -33,6 +34,7 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
+Wordnik
 YandexMusic
 authorSTREAM
 dailykos
