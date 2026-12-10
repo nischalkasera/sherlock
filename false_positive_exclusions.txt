@@ -3,6 +3,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Blogger
 Championat
 Chatujme.cz
 Codolio
@@ -18,7 +19,6 @@ Minecraft
 ObservableHQ
 Odysee
 PCGamer
-Pychess
 Rarible
 Realmeye
 Reddit
@@ -28,6 +28,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
@@ -40,6 +41,7 @@ hunting
 igromania
 interpals
 mercadolivre
+nnRU
 opennet
 phpRU
 social.tchncs.de
