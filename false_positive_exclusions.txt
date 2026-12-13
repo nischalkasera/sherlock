@@ -18,7 +18,9 @@ Linktree
 Memrise
 Minecraft
 ObservableHQ
+Odysee
 PCGamer
+Pornhub
 Rarible
 Realmeye
 Reddit
@@ -28,6 +30,7 @@ Scribd
 Shelf
 SlideShare
 Spotify
+Trakt
 TryHackMe
 Velomania
 Vero
