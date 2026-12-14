@@ -9,6 +9,7 @@ Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
+Flipboard
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -16,11 +17,10 @@ Hubski
 Instapaper
 Linktree
 Memrise
-Minecraft
 ObservableHQ
 Odysee
+Outgress
 PCGamer
-Pornhub
 Rarible
 Realmeye
 Reddit
