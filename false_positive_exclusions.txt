@@ -3,22 +3,20 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-Gravatar
 Hashnode
-Houzz
 Hubski
 Instapaper
 Linktree
 Memrise
 ObservableHQ
 Odysee
-OurDJTalk
 PCGamer
 Rarible
 Realmeye
@@ -33,12 +31,15 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
 fixya
 hunting
+igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
