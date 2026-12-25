@@ -9,8 +9,6 @@ Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
-Eintracht Frankfurt Forum
-F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -45,5 +43,5 @@ igromania
 interpals
 mercadolivre
 opennet
-phpRU
 social.tchncs.de
+xHamster
